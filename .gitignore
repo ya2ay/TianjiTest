@@ -1,0 +1,38 @@
+# 忽略编译输出文件夹
+/Debug/
+/Release/
+/x64/
+/Win32/
+/res/
+
+# 忽略Visual Studio 临时和配置文件
+*.ncb
+*.suo
+*.user
+*.aps
+*.opt
+*.sdf
+*.db
+*.opendb
+.vs/
+
+# 忽略编译生成的中间文件
+*.obj
+*.exe
+*.ilk
+*.pdb
+*.pch
+
+# 忽略编译日志和临时文件
+*.log
+*.plg
+*.tmp
+*.bak
+
+# 忽略资源编译临时文件
+*.res
+*.tlb
+*.tlh
+
+# 忽略用户特定文件
+*.vcxproj.user
